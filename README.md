@@ -23,6 +23,6 @@ Most pump.fun launches die within minutes. A small set shows unmistakable organi
 | v1 (0.2 SOL stake) | +0.7512 | +0.3817 | 87 | 215 | 0.184 | 0.048 |
 | **v2 (0.3 SOL stake, final)** | **+1.1930** | **+0.7795** | 86 | 213 | 0.174 | 0.056 |
 
-Parameter variants tried on the same dev window: stronger recent-flow requirement +1.1702, shorter 150-slot hold +0.8581, earlier +40% take-profit +0.7818, bigger 0.4 SOL stake +0.7699, sibling Surge Rider unchanged +0.7003. The 0.3 SOL stake won; the rest were rejected. Stress test (20 rebuilt copies) results are in STRATEGY.md.
+Parameter variants tried on the same dev window: stronger recent-flow requirement +1.1702, shorter 150-slot hold +0.8581, earlier +40% take-profit +0.7818, bigger 0.4 SOL stake +0.7699, sibling Surge Rider unchanged +0.7003, TP1 selling 75% +0.3172, loose filter +0.2550, slot-zero burst entry +0.0841. The 0.3 SOL stake won; the rest were rejected. Stress test (20 rebuilt copies): median −1.13 SOL, only 2 of 20 positive — the dev edge leans on this window's coins; see STRATEGY.md for the honest assessment. Self-review 68/100.
 
 For comparison, the kit's house pilots on the same window: momentum −9.40 SOL, reversion −3.97 SOL, sniper −0.49 SOL, equal-weight −0.02 SOL, hold-cash 0. This entry is a strict-filter, low-drawdown design: it does not chase the dev leaderboard's overfit peaks, it aims for a positive, low-variance score on the fresh final window.
