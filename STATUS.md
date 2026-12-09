@@ -9,4 +9,4 @@
 - Dev leaderboard (live, 9 Dec ~16:40 WIB): top 3 +58.01 / +18.35 / +9.79 SOL; 10th paid place +5.70 SOL. This entry's +1.19 would rank mid-teens to mid-twenties — below the paid places on dev.
 - Variants tried: 8 (stake, flow, hold, TP1 level/frac, burst entry, loose filter). Best is v2 (+1.1930).
 - Self-review: **68/100** (below the 80 bar; the family tops out at +1.19 and further tuning would overfit dev. Submitted as a free lottery ticket, not a favourite — parent decides).
-- Submit: pending (parent bundles, checks, submits). Entry is free, no fee to pay.
+- Submit: DONE 9 Dec 2026 16:47 WIB. Submission `01a25a33-1512-772c-b887-06705cc89b33`, site name "Proper Proton KHNJQ", commit `8d2adb558f4fac3a008a77bbe2ffce32d68f2f31`, bundle `/tmp/pf6h-bundle.tar.gz` (329,924 bytes, sha256 `cda31d7cfe249950e4729ac28cc6a2fcf86f949661276ecc15e4caafa8aaa08b`). Check local 15 passed, 0 failed, 4 skipped. API verification: owner sendy-crypto, status preparing, error null. Entry window ends 10 Dec 2026 07:50 WIB, then 6h evaluation.
